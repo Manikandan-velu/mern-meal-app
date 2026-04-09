@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.active {
+    @apply pb-1 border-b-2 border-[#49557e] cursor-pointer
+}
